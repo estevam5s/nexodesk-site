@@ -1,0 +1,66 @@
+import type { Metadata } from 'next';
+import { SITE } from '@/lib/site';
+
+export const metadata: Metadata = {
+  title: 'Registro de alterações',
+  description: 'Tudo o que mudou em cada versão do NexoDesk.',
+  alternates: { canonical: '/changelog' },
+};
+
+const RELEASES = [
+  {
+    v: '1.0.0',
+    date: '5 de dezembro de 2026',
+    groups: [
+      ['Sessão remota', [
+        'Visualização e controle de outro computador pelo ID de 9 dígitos, entre Windows e macOS.',
+        'Vídeo por WebRTC com H.264 por padrão e três modos de qualidade.',
+        'Troca de monitor, ajuste à janela, tamanho original e tela cheia.',
+        'Atalhos de teclado (Alt+Tab, Win, Ctrl+Shift+Esc, Command+Espaço e outros) e troca automática de Ctrl e Command.',
+        'Estatísticas de conexão: resolução, quadros por segundo, taxa, latência, codec e rota.',
+      ]],
+      ['Permissões', [
+        'Painel de pedido de acesso com uma chave por permissão.',
+        'Permissões alteráveis durante a sessão, com aviso para quem está acessando.',
+        'Acesso não supervisionado com senha (scrypt e desafio), opção de lembrar a senha e bloqueio após 5 erros.',
+        'Lista de IDs autorizados.',
+      ]],
+      ['Arquivos e comunicação', [
+        'Navegação nas pastas do outro computador, download e envio de arquivos, inclusive arrastando e soltando.',
+        'Chat, área de transferência sincronizada, captura de imagem e gravação em vídeo.',
+      ]],
+      ['Aplicativo', [
+        'Favoritos com apelido, sessões recentes com status online e detecção na rede local.',
+        'Bandeja do sistema, iniciar com o sistema e link de convite nexodesk://.',
+        'Tela de permissões do sistema (Gravação de Tela e Acessibilidade no macOS).',
+        'Servidor de IDs com Docker e suporte a TURN.',
+      ]],
+    ] as [string, string[]][],
+  },
+];
+
+export default function Changelog() {
+  return (
+    <>
+      <section className="page-hero">
+        <div className="container">
+          <span className="eyebrow">Novidades</span>
+          <h1>Registro de alterações</h1>
+          <p>O que mudou em cada versão. Os arquivos de todas as versões ficam na <a href={`${SITE.repoUrl}/releases`} target="_blank" rel="noopener noreferrer">página de releases</a>.</p>
+        </div>
+      </section>
+      <div className="container" style={{ maxWidth: 980, paddingBottom: 72 }}>
+        {RELEASES.map((r) => (
+          <section className="release" key={r.v} id={`v${r.v}`}>
+            <aside><strong>{r.v}</strong><span>{r.date}</span></aside>
+            <div>
+              {r.groups.map(([title, items]) => (
+                <div key={title}><h3>{title}</h3><ul>{items.map((i) => <li key={i}>{i}</li>)}</ul></div>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+    </>
+  );
+}
