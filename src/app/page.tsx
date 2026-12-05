@@ -55,7 +55,7 @@ export default async function Home() {
 
           <div className="platforms" aria-label="Sistemas disponíveis">
             <Link className="platform" href="/download#windows"><IconWindows />Windows<small>10 e 11, 64 bits</small></Link>
-            <Link className="platform" href="/download#mac"><IconMac />macOS<small>chip Apple (M1 a M4)</small></Link>
+            <Link className="platform" href="/download#mac"><IconMac />macOS<small>chip Apple e Intel</small></Link>
             <Link className="platform" href="/servidor-proprio"><IconDocker />Servidor<small>Linux com Docker</small></Link>
           </div>
         </div>

@@ -9,6 +9,26 @@ export const metadata: Metadata = {
 
 const RELEASES = [
   {
+    v: '1.0.2',
+    date: '5 de dezembro de 2026',
+    groups: [
+      ['Desempenho', [
+        'Mouse mais rápido: o movimento vai por um canal que não espera reenvio de pacote perdido, então o cursor não trava quando a rede oscila.',
+        'Buffer de vídeo reduzido ao mínimo no computador que acessa (cerca de 22 ms, antes 50 a 150 ms).',
+        'macOS: o mouse de quem está no computador acessado não fica mais parado 0,25 s depois de cada movimento remoto.',
+      ]],
+      ['Imagem', [
+        'Codificação na placa de vídeo (H.265, depois H.264): de cerca de 32 para 57 quadros por segundo nos testes.',
+        'Imagem nítida desde o primeiro segundo, com taxa inicial de 6 Mbit/s e até 20 Mbit/s no modo Melhor qualidade.',
+        'Telas Retina e 4K mantêm 60 quadros por segundo com limite de largura por modo de qualidade.',
+      ]],
+      ['Novidades', [
+        'Versão para Mac com processador Intel.',
+        'Aviso quando a rede bloqueia a conexão direta e a sessão passa pelo servidor intermediário.',
+      ]],
+    ] as [string, string[]][],
+  },
+  {
     v: '1.0.1',
     date: '5 de dezembro de 2026',
     groups: [

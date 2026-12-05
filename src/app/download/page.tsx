@@ -61,10 +61,10 @@ export default async function Download() {
           <article className="dl-card" id="mac">
             <header>
               <IconMac />
-              <div><h2>macOS</h2><small>macOS 12 ou mais novo, chip Apple (M1 a M4)</small></div>
+              <div><h2>macOS</h2><small>macOS 12 ou mais novo, chip Apple ou Intel</small></div>
             </header>
             {a.macArm && (
-              <a className="btn-primary" href={a.macArm.url}><IconDownload width={20} height={20} />Baixar para Mac ({mb(a.macArm.size)})</a>
+              <a className="btn-primary" href={a.macArm.url}><IconDownload width={20} height={20} />Mac com chip Apple ({mb(a.macArm.size)})</a>
             )}
             {a.macIntel
               ? <a className="btn-ghost" href={a.macIntel.url}>Mac com processador Intel ({mb(a.macIntel.size)})</a>
