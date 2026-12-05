@@ -40,7 +40,7 @@ export function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <Link href="/" className="brand" aria-label="NexoDesk"><LogoMark size={34} /><span>NexoDesk</span></Link>
+            <Link href="/" className="brand" aria-label="NexoDesk"><LogoMark size={32} /><span>NexoDesk</span></Link>
             <p>Acesso remoto gratuito entre Windows e macOS, com código aberto e servidor que você pode hospedar.</p>
           </div>
           {COLS.map((c) => (

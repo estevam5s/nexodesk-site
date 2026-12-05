@@ -79,7 +79,7 @@ export default async function Download() {
         </div>
 
         <div className="prose" style={{ paddingTop: 56 }}>
-          <div className="callout"><IconInfo /><div>Os dois computadores precisam usar o mesmo servidor de IDs. Ele fica em <strong>Configurações, Geral, Servidor de IDs</strong>. Veja como subir o seu em <Link href="/servidor-proprio">Servidor próprio</Link>.</div></div>
+          <div className="callout"><IconInfo /><div>O NexoDesk já vem conectado ao servidor público: é só instalar nos dois computadores. Se você instalou a versão 1.0.0 e aparece &quot;Sem conexão com o servidor de IDs&quot;, instale esta versão por cima. Para usar um servidor seu, veja <Link href="/servidor-proprio">Servidor próprio</Link>.</div></div>
 
           <h2>Como conectar</h2>
           <div className="steps">

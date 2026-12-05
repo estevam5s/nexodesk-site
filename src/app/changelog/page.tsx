@@ -9,6 +9,23 @@ export const metadata: Metadata = {
 
 const RELEASES = [
   {
+    v: '1.0.1',
+    date: '5 de dezembro de 2026',
+    groups: [
+      ['Conexão', [
+        'O aplicativo agora usa o servidor público do NexoDesk por padrão e funciona em qualquer computador sem configuração.',
+        'Quem estava com o endereço antigo (ws://127.0.0.1:8787) passa para o servidor público automaticamente ao atualizar.',
+        'Servidor TURN no ar para redes que bloqueiam conexão direta, como 4G, CGNAT e firewall de empresa.',
+      ]],
+      ['Visual', [
+        'Novo logo e novo ícone do aplicativo, com a cor da marca em azul.',
+      ]],
+      ['Correções', [
+        'Windows: o ícone da bandeja e da janela não aparecia, e o executável mostrava o ícone genérico.',
+      ]],
+    ] as [string, string[]][],
+  },
+  {
     v: '1.0.0',
     date: '5 de dezembro de 2026',
     groups: [

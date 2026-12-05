@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'NexoDesk',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://nexodesk.vercel.app',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://nexodesk-site.vercel.app',
   repo: 'estevam5s/nexodesk',
   repoUrl: 'https://github.com/estevam5s/nexodesk',
   description:

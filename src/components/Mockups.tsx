@@ -10,7 +10,7 @@ export function AppMockup({ id = '418 207 935' }: { id?: string }) {
     <div className="mk-window mk-app" role="img" aria-label="Janela principal do NexoDesk mostrando o ID deste dispositivo">
       <div className="mk-title">
         <Dots />
-        <span className="mk-brand"><LogoMark size={14} />NexoDesk</span>
+        <span className="mk-brand"><LogoMark size={14} tone="tile" />NexoDesk</span>
         <span className="mk-tab">Nova sessão</span>
       </div>
       <div className="mk-address">

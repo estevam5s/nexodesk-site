@@ -51,9 +51,10 @@ export const FAQ: FaqItem[] = [
     ],
   },
   {
-    q: 'Posso usar o meu próprio servidor?',
+    q: 'Preciso de um servidor? Posso usar o meu?',
     a: [
-      'Sim. O servidor de IDs é um programa pequeno em Node.js que roda em qualquer VPS com Docker. Depois é só colocar o endereço em Configurações, Geral, Servidor de IDs, nos computadores que vão se conectar.',
+      'Não é obrigatório: o aplicativo já vem conectado ao servidor público do NexoDesk e funciona em qualquer computador sem configurar nada.',
+      'Se preferir que nada passe por servidores de terceiros, o servidor de IDs é um programa pequeno em Node.js que roda em qualquer VPS com Docker. Depois é só colocar o endereço em Configurações, Geral, Servidor de IDs, nos computadores que vão se conectar.',
     ],
   },
   {

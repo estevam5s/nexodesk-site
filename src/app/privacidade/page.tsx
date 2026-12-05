@@ -29,8 +29,8 @@ export default function Privacidade() {
         <h2>3. Endereço IP</h2>
         <p>Para criar a conexão direta, os dois computadores trocam endereços de rede. Isso significa que o computador do outro lado pode ver o seu endereço IP, como acontece em qualquer chamada de vídeo. O servidor de IDs também vê o IP de quem se conecta a ele.</p>
 
-        <h2>4. Servidor próprio</h2>
-        <p>Se você usa um servidor de IDs hospedado por outra pessoa ou empresa, quem opera esse servidor é responsável pelos dados tratados nele.</p>
+        <h2>4. Servidor público e servidor próprio</h2>
+        <p>Por padrão, o aplicativo usa o servidor público do NexoDesk, que guarda apenas o que está descrito no item 2 e mantém registros técnicos de conexão (data, ID e endereço IP) para segurança, em arquivos de tamanho limitado que são sobrescritos automaticamente. Se você usa um servidor de IDs hospedado por outra pessoa ou empresa, quem opera esse servidor é responsável pelos dados tratados nele.</p>
 
         <h2>5. Seus direitos (LGPD)</h2>
         <p>Você pode apagar todos os dados do aplicativo removendo o NexoDesk e a pasta de configuração dele. Para pedir a remoção do seu ID do servidor oficial, ou para qualquer dúvida sobre dados pessoais, abra uma solicitação no <a href={`${SITE.repoUrl}/issues`} target="_blank" rel="noopener noreferrer">GitHub</a> sem incluir informações pessoais no texto.</p>

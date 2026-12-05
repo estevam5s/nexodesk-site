@@ -4,15 +4,15 @@ export type Asset = { name: string; size: number; url: string; downloads: number
 export type Release = { tag: string; version: string; date: string; url: string; assets: Asset[] };
 
 const FALLBACK: Release = {
-  tag: 'v1.0.0',
-  version: '1.0.0',
-  date: '2026-12-05T17:45:00Z',
-  url: `${SITE.repoUrl}/releases/tag/v1.0.0`,
+  tag: 'v1.0.1',
+  version: '1.0.1',
+  date: '2026-12-05T18:52:00Z',
+  url: `${SITE.repoUrl}/releases/tag/v1.0.1`,
   assets: [
-    { name: 'NexoDesk-Setup-1.0.0-x64.exe', size: 106840754, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.0/NexoDesk-Setup-1.0.0-x64.exe` },
-    { name: 'NexoDesk-1.0.0-portable-x64.exe', size: 97348041, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.0/NexoDesk-1.0.0-portable-x64.exe` },
-    { name: 'NexoDesk-1.0.0-mac-arm64.zip', size: 118962121, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.0/NexoDesk-1.0.0-mac-arm64.zip` },
-    { name: 'SHA256SUMS.txt', size: 288, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.0/SHA256SUMS.txt` },
+    { name: 'NexoDesk-Setup-1.0.1-x64.exe', size: 106885108, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.1/NexoDesk-Setup-1.0.1-x64.exe` },
+    { name: 'NexoDesk-1.0.1-portable-x64.exe', size: 97388532, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.1/NexoDesk-1.0.1-portable-x64.exe` },
+    { name: 'NexoDesk-1.0.1-mac-arm64.zip', size: 119002617, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.1/NexoDesk-1.0.1-mac-arm64.zip` },
+    { name: 'SHA256SUMS.txt', size: 288, downloads: 0, url: `${SITE.repoUrl}/releases/download/v1.0.1/SHA256SUMS.txt` },
   ],
 };
 
